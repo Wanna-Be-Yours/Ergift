@@ -460,7 +460,7 @@ export default function Profile2Page() {
               </div>
               <div className="detail-content">
                 <div className="detail-label">Umur</div>
-                <div className="detail-value">16 Tahun</div>
+                <div className="detail-value">17 Tahun</div>
               </div>
             </div>
 

@@ -790,17 +790,17 @@ export default function AlbumPage() {
                     <em className="page-theme">Cutest Moments</em>
                   </div>
                   <div className="photo-grid">
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/1.webp", "Cutest #1")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/3.webp", "Cutest #1")}>
                       <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/1.webp" alt="Album 1" /></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/3.webp" alt="Album 1" /></div>
                     </div>
                     <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/2.webp", "Cutest #2")}>
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/2.webp" alt="Album 2" /></div>
                     </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/3.webp", "Cutest #3")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/1.webp", "Cutest #3")}>
                       <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/3.webp" alt="Album 3" /></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/1.webp" alt="Album 3" /></div>
                     </div>
                   </div>
                 </div>
@@ -838,17 +838,17 @@ export default function AlbumPage() {
                     <em className="page-theme">Sweet Magic</em>
                   </div>
                   <div className="photo-grid">
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/7.webp", "Pure Nature")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/9.webp", "Pure Nature")}>
                       <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/7.webp" alt="Album 7" /></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/9.webp" alt="Album 7" /></div>
                     </div>
                     <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/8.webp", "Sea Breeze")}>
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/8.webp" alt="Album 8" /></div>
                     </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/9.webp", "Blue Waves")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/7.webp", "Blue Waves")}>
                       <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/9.webp" alt="Album 9" /></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/7.webp" alt="Album 9" /></div>
                     </div>
                   </div>
                 </div>
@@ -894,9 +894,9 @@ export default function AlbumPage() {
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/14.webp" alt="Album 14" /></div>
                     </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/16.webp", "Precious Gift")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/15.webp", "Precious Gift")}>
                       <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/16.webp" alt="Album 16" /></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/15.webp" alt="Album 15" /></div>
                     </div>
                   </div>
                 </div>
@@ -910,17 +910,17 @@ export default function AlbumPage() {
                     <em className="page-theme">Pure Joy</em>
                   </div>
                   <div className="photo-grid">
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/17.webp", "Pure Joy")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/16.webp", "Pure Joy")}>
+                      <div className="washi-tape"></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/16.webp" alt="Album 16" /></div>
+                    </div>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/17.webp", "Together")}>
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/17.webp" alt="Album 17" /></div>
                     </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/18.webp", "Together")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/18.webp", "Always You")}>
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/18.webp" alt="Album 18" /></div>
-                    </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/19.webp", "Always You")}>
-                      <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/19.webp" alt="Album 19" /></div>
                     </div>
                   </div>
                 </div>
@@ -934,17 +934,17 @@ export default function AlbumPage() {
                     <em className="page-theme">My Whole Universe</em>
                   </div>
                   <div className="photo-grid">
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/20.webp", "Beautiful Smile")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/19.webp", "Beautiful Smile")}>
+                      <div className="washi-tape"></div>
+                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/19.webp" alt="Album 19" /></div>
+                    </div>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/20.webp", "Eternal Love")}>
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/20.webp" alt="Album 20" /></div>
                     </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/21.webp", "Eternal Love")}>
+                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/21.webp", "Fond Album")}>
                       <div className="washi-tape"></div>
                       <div className="photo-frame"><img src="/Menu/FavAlbum-main/21.webp" alt="Album 21" /></div>
-                    </div>
-                    <div className="photo-card" onClick={() => openLightbox("/Menu/FavAlbum-main/22.webp", "Fond Album")}>
-                      <div className="washi-tape"></div>
-                      <div className="photo-frame"><img src="/Menu/FavAlbum-main/22.webp" alt="Album 22" /></div>
                     </div>
                   </div>
                 </div>
@@ -959,7 +959,7 @@ export default function AlbumPage() {
                   </div>
                   <div className="letter-container">
                     <div className="letter-paper">
-                      <p className="letter-salutation">Dear Keysaa,</p>
+                      <p className="letter-salutation">Dear Elin</p>
                       <p className="letter-body">
                         Teruntuk pemilik mata indah yang diam-diam mampu membuat dunia terasa lebih tenang, entah sejak kapan aku mulai jatuh pada cara matamu memandang semesta. Ada sesuatu di sana—sesuatu yang sulit dijelaskan oleh kata-kata biasa. Seolah setiap tatapanmu menyimpan rumah bagi hati-hati yang lelah, tempat seseorang bisa tinggal sejenak tanpa merasa dihakimi oleh dunia.
                         <br /><br />
@@ -971,7 +971,7 @@ export default function AlbumPage() {
                         <br /><br />
                         maaff yaa kaloo album nya belumm rapihhh, nantii akuu rapihinn lagii
                       </p>
-                      <div className="wax-seal" title="Seal with love">K</div>
+                      <div className="wax-seal" title="Seal with love">E</div>
                     </div>
                   </div>
                 </div>
@@ -993,9 +993,9 @@ export default function AlbumPage() {
                 <div className="page-cover" style={{ height: "100%", background: "linear-gradient(135deg, #590d22 0%, #800f2f 50%, #a21232 100%)" }}>
                   <div className="cover-border" style={{ borderColor: "rgba(255, 215, 0, 0.3)" }}>
                     <div className="cover-sub" style={{ color: "rgba(255,255,255,0.75)" }}>Made with Love</div>
-                    <div className="cover-title" style={{ fontSize: "2rem" }}>For Keysaa</div>
+                    <div className="cover-title" style={{ fontSize: "2rem" }}>For Elin</div>
                     <div style={{ width: "40px", height: "1px", background: "rgba(255,215,0,0.3)", margin: "1rem auto" }}></div>
-                    <div className="cover-sub" style={{ fontSize: "0.8rem", letterSpacing: "2px" }}>27.06.2026</div>
+                    <div className="cover-sub" style={{ fontSize: "0.8rem", letterSpacing: "2px" }}>12.08.2026</div>
                   </div>
                 </div>
               </div>

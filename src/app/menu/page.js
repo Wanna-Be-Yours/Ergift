@@ -50,16 +50,20 @@ export default function MenuPage() {
           router.push("/menu/flower");
           break;
         case "words":
-          router.push("/menu/affirmation");
+          // router.push("/menu/affirmation");
+          alert("Tungguin yaa");
           break;
         case "calc":
-          router.push("/menu/calc");
+          // router.push("/menu/calc");
+          alert("Tungguin yaa");
           break;
         case "gallery":
-          router.push("/menu/gallery");
+          // router.push("/menu/gallery");
+          alert("Tungguin yaa tadi ga ke save");
           break;
         case "games":
-          router.push("/menu/games");
+          // router.push("/menu/games");
+          alert("Tungguin yaa");
           break;
         case "birth":
           const now = new Date();
